@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.volumeboost'
+    compileSdk 34
+    defaultConfig { applicationId 'com.volumeboost'; minSdk 28; targetSdk 34; versionCode 5; versionName '1.4' }
+}
